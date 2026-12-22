@@ -1,0 +1,6 @@
+[
+  { "name": "1-live-duel.jpg", "query": "?shot=live&seed=20261223" },
+  { "name": "2-replay.jpg", "query": "?shot=replay&seed=20261223" },
+  { "name": "3-leaderboard.jpg", "query": "?shot=league&seed=20261223" },
+  { "name": "4-version-comparison.jpg", "query": "?shot=versions&seed=20261223" }
+]
